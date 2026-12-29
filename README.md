@@ -1,1 +1,1 @@
-A web-based admission form designed with a clean and user-friendly interface. This project features organized input fields for student registration, course selection, and contact details, ensuring a smooth enrollment process for users
+A web-based admission form designed with a clean and user-friendly interface. This project features organized input fields for student registration, course selection, and contact details, ensuring a smooth enrollment process for users.
